@@ -1,5 +1,3 @@
-## [[Knowledge Base]] 
-
 ### 
 * [[Alerts]]
 
