@@ -1,6 +1,0 @@
-#### Monitoring
-* [[Alerts]]
-
-#### Explorer
-* [[Explorer]]
-
