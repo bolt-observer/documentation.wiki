@@ -4,10 +4,10 @@ To receive alerts from our platform on telegram you need to create a [new bot on
 # Step 1: Setup
 Login to your account. If you haven't already done it, add a node to monitor in the “Nodes” section. 
 
-![Integration_Step1](https://www.notion.so/boltobserver/Alerts-on-Telegram-4111f5ac726e4d4da18c4eb53a6fe7f5#91f6f447facd488dbe3e30a5c38b8644)
+![Integration_Step1](https://user-images.githubusercontent.com/100695254/170029396-b8b4d155-b42c-4acc-a429-61a83e62a5e2.png)
 
 In the “Alerts” section, create a new alert and choose Telegram in the field “type”
-![](https://www.notion.so/boltobserver/Alerts-on-Telegram-4111f5ac726e4d4da18c4eb53a6fe7f5#91f6f447facd488dbe3e30a5c38b8644)
+![Integration_Step2](https://user-images.githubusercontent.com/100695254/170029542-451c0cfa-b233-44ae-ae52-bd76a8aeea14.png)
 
 # Step 2: Enter bot_key and chat ID
 You are now invited to enter the bot_key (token) and chat ID
