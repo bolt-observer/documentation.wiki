@@ -7,10 +7,12 @@ Login to your account. If you haven't already done it, add a node to monitor in 
 ![Integration_Step1](https://user-images.githubusercontent.com/100695254/170029396-b8b4d155-b42c-4acc-a429-61a83e62a5e2.png)
 
 In the “Alerts” section, create a new alert and choose Telegram in the field “type”
-![Integration_Step2](https://user-images.githubusercontent.com/100695254/170029542-451c0cfa-b233-44ae-ae52-bd76a8aeea14.png)
 
 # Step 2: Enter bot_key and chat ID
+
 You are now invited to enter the bot_key (token) and chat ID
+
+![Integration_Step2](https://user-images.githubusercontent.com/100695254/170029542-451c0cfa-b233-44ae-ae52-bd76a8aeea14.png)
 
 ⚠️Warning: The ID required to connect to [bolt.observer](http://bolt.observer/) is the chat ID, and it shouldn't be confused with the participants' ID.
 
