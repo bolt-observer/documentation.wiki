@@ -29,7 +29,7 @@ You can click on the test button in your Telegram alert and you should see a “
 
 ![Integration_Step3](https://user-images.githubusercontent.com/100695254/170030173-717168e3-e2a1-40bb-b252-690efce3cb87.png)
 
-On your Telegram group, you will receive the following message
+On your Telegram chat, you will receive the following message
 
 ![Integration_Test](https://user-images.githubusercontent.com/100695254/170030473-d5d8b312-32d3-4c8a-ab85-73c26851e0de.jpg)
 
