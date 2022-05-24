@@ -10,8 +10,8 @@ In the “Alerts” section, create a new alert and choose Telegram in the field
 # Step 2: Enter bot_key and chatID
 You are now invited to enter the bot_key (token) and chat ID
 
-⚠️Warning: The ID that will help us connect to [[bolt.observer](http://bolt.observer/)](http://bolt.observer) is the chat ID, and it shouldn't be confused with the participants' ID.
+⚠️Warning: The ID required to connect to [[bolt.observer](http://bolt.observer/)] is the chat ID, and it shouldn't be confused with the participants' ID.
 
 ⚠️Warning: The chat id format is a string of numbers. Example: -1001674000166
 
-⚠️Warning: Make sure you include all characters after “:”. In this example, “-” must be included
+⚠️Warning: Make sure you include all characters after “:”. In the example above, “-” must be included
