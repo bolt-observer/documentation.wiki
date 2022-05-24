@@ -1,14 +1,14 @@
 # Prerequesites
 To receive alerts from our platform on telegram you need to create a [new bot on telegram](https://core.telegram.org/bots#6-botfather) (or use an existing one).
 
-# Step 1: Setup
+## # Step 1: Setup
 Login to your account. If you haven't already done it, add a node to monitor in the “Nodes” section. 
 
 ![Integration_Step1](https://user-images.githubusercontent.com/100695254/170029396-b8b4d155-b42c-4acc-a429-61a83e62a5e2.png)
 
 In the “Alerts” section, create a new alert and choose Telegram in the field “type”
 
-# Step 2: Enter bot_key and chat ID
+## # Step 2: Enter bot_key and chat ID
 
 You are now invited to enter the bot_key (token) and chat ID
 
@@ -22,7 +22,7 @@ You are now invited to enter the bot_key (token) and chat ID
 
 Once your alert is saved, it appears with other alerts that had previously been configured. 
 
-# Step 3: Test
+## # Step 3: Test
 The last step is to make sure the flow of notifications works properly. 
 
 You can click on the test button in your Telegram alert and you should see a “message sent” at the bottom of the page informing you that the message has been sent.
