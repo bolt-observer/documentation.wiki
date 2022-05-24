@@ -3,4 +3,4 @@ To receive alerts from our platform on telegram you need to create a [new bot on
 Login to your account. If you haven't already done it, add a node to monitor in the “Nodes” section. 
 
 In the “Alerts” section, create a new alert and choose Telegram in the field “type”
-![Screenshot from 2022-05-11 11-10-43.png](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/3e110bfb-9cdb-4050-9ac9-8895bc3ccd8b/Screenshot_from_2022-05-11_11-10-43.png)
+https://www.notion.so/boltobserver/Alerts-on-Telegram-4111f5ac726e4d4da18c4eb53a6fe7f5#91f6f447facd488dbe3e30a5c38b8644
