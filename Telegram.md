@@ -20,8 +20,6 @@ You are now invited to enter the bot_key (token) and chat ID
 
 ⚠️Warning: Make sure you include all characters after “:”. In the example above, “-” must be included
 
-Image
-
 Once your alert is saved, it appears with other alerts that had previously been configured. 
 
 # Step 3: Test
@@ -29,10 +27,10 @@ The last step is to make sure the flow of notifications works properly.
 
 You can click on the test button in your Telegram alert and you should see a “message sent” at the bottom of the page informing you that the message has been sent.
 
-Image
+![Integration_Step3](https://user-images.githubusercontent.com/100695254/170030173-717168e3-e2a1-40bb-b252-690efce3cb87.png)
 
 On your Telegram group, you will receive the following message
 
-Image
+![Integration_Test](https://user-images.githubusercontent.com/100695254/170030473-d5d8b312-32d3-4c8a-ab85-73c26851e0de.jpg)
 
 Et voilà! You are ready to go! 
