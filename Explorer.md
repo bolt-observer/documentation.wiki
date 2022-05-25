@@ -1,0 +1,24 @@
+Explorer is a tool for exploring lightning network. It enables you to find nodes with various filters, anywhere channel sizes, distance (number of hops) from your node, fees etc. 
+
+Available filters:
+- Fees
+  - Incoming
+    - Average Base Fee
+    - Average Free Rate
+    - Median Base Fee
+    - Median Fee Rate
+  - Outgoing
+    - Average Base Fee
+    - Average Free Rate
+    - Median Base Fee
+    - Median Fee Rate
+- Channel capacity
+  - Average Channel Capacity
+  - Median Channel Capacity 
+  - Minimum Channel Capacity 
+  - Maximum Channel Capacity 
+- Number of Channels
+- Total Capacity 
+- Hops to reference node
+
+
