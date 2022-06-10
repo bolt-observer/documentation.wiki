@@ -19,11 +19,12 @@ Available filters:
   - Maximum Channel Capacity 
 - Number of Channels
 - Total Capacity 
-- Hops to reference node
 - Connectivity
   - ipv4
   - ipv6
   - tor
+- Hops to reference node
+
 
 
 Reference node is an anchor point from which you can filter nodes by their distance from it, for example if you only want to see nodes that are further than 2 hops away.
