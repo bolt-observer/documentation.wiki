@@ -1,7 +1,7 @@
 Our reachability monitoring provides various options for alert delivery:
 * [[Discord]]
 * Email 
-* OpsGenie
+* [[OpsGenie]]
 * PagerDuty
 * [[Slack]]
 * [[Telegram]]
