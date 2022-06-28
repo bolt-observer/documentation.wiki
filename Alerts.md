@@ -1,6 +1,6 @@
 Our reachability monitoring provides various options for alert delivery:
 * [[Discord]]
-* Email 
+* [[Email]] 
 * [[OpsGenie]]
 * PagerDuty
 * [[Slack]]
