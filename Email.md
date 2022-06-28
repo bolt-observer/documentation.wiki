@@ -10,7 +10,7 @@ Configure the alert with a name and an email address, and click save.
 
 ![image](https://user-images.githubusercontent.com/100695254/176271722-2510748a-061a-470c-af72-b58b658432d9.png)
 
-You can test if the integration works by clicking on "Test" and you should receive an alert by email. 
+Make sure your alert and integration work properly by clicking on “test”. A message “Alert sent” should appear at the bottom of your screen and you should receive an alert message on your email. 
 
 ![testemail](https://user-images.githubusercontent.com/100695254/176272017-63ee92ee-afcc-45c6-8680-cfcc2ff0d078.gif)
 
