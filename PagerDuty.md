@@ -24,7 +24,7 @@ The next screen will take you to the integrations settings. From the right-hand 
 
 # Integration in bolt.observer
 
-Paste the key into the field “Routing Key” and save.
+Paste the key into the field “Routing Key”, select the region and save.
 
 ⚠️ Make sure you enter the same region as you one you defined in your profile on Pagerduty (us or eu)
 
