@@ -1,4 +1,4 @@
-Explorer is a tool for exploring lightning network. It enables you to find nodes with various filters, anywhere channel sizes, distance (number of hops) from your node, fees etc. 
+[Explorer](https://bolt.observer/explorer) is a tool for exploring lightning network. It enables you to find nodes with various filters, anywhere channel sizes, distance (number of hops) from your node, fees etc. 
 
 Available filters:
 - Fees
