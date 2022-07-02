@@ -18,6 +18,8 @@ Available filters:
   - Minimum Channel Capacity 
   - Maximum Channel Capacity 
 - Number of Channels
+- Minimum Channel Size Limit
+- Maximum Channel Size Limit
 - Total Capacity 
 - Connectivity
   - ipv4
